@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ORA HUB",
+  "description": "Premium Educational and Interactive Diagnostic Portal for Oracle DBA, RAC, Data Guard, SQL tuning, and Goldengate professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

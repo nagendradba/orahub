@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;650;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Brand Palette: Cool High-End Navy & System Slate */
+  --color-redwood-50: #ffffff;
+  --color-redwood-100: #f8fafc;
+  --color-redwood-200: #e2e8f0;
+  --color-redwood-300: #cbd5e1;
+  --color-redwood-400: #94a3b8;
+  --color-redwood-500: #64748b;
+  --color-redwood-800: #1e293b;
+  --color-redwood-900: #0f172a;
+  --color-redwood-950: #030712;
+
+  /* Corporate Cool Ocean Blue */
+  --color-orared-50: #f0f7ff;
+  --color-orared-100: #e0f2fe;
+  --color-orared-200: #bae6fd;
+  --color-orared-500: #0284c7;
+  --color-orared-550: #0274b3;
+  --color-orared-555: #027cbd;
+  --color-orared-600: #0369a1;
+  --color-orared-655: #02598c;
+  --color-orared-700: #075985;
+  --color-orared-800: #0c4a6e;
+  --color-orared-950: #032d4b;
+  --color-orared-405: #38bdf8;
+  
+  --color-amberwood-500: #d99232;
+  --color-amberwood-550: #d99232;
+  --color-amberwood-600: #af6f1c;
+
+  /* Custom high-contrast balanced slate shades */
+  --color-slate-350: #94a3b8;
+  --color-slate-405: #8292a6;
+  --color-slate-450: #64748b;
+  --color-slate-650: #475569;
+  --color-slate-705: #334155;
+  --color-slate-700: #334155;
+  --color-slate-805: #1e293b;
+  --color-slate-850: #1e293b;
+
+  --color-redwood-250: #cbd5e1;
+  --color-redwood-850: #1e293b;
+  --color-redwood-555: #475569;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+pre, code {
+  font-family: var(--font-mono);
+}
+
+/* Scrollbar and generic visual refinements */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom layout helper animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
